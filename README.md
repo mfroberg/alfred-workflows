@@ -20,6 +20,7 @@ build.sh               zips every src/<name>/ into dist/<name>.alfredworkflow
 
 - Add a workflow: create `src/<name>/` with an `info.plist` (or export one from Alfred and unzip it there).
 - Build: `./build.sh`
+- Release: push a tag (`git tag v1.0.0 && git push origin v1.0.0`). GitHub Actions builds every workflow and attaches the `.alfredworkflow` files to a new release.
 - Install: double-click a file in `dist/` and click Import in Alfred.
 
 Do not commit secrets (API tokens in a workflow's `prefs.plist`).
