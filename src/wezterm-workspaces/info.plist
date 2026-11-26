@@ -38,7 +38,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>59C6AD61-37CE-45F5-A188-AAA503C5DF7B</string>
+				<string>7D7110E8-A893-44B9-AB87-D178F34998F9</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -51,7 +51,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>554DDF78-C8D2-4265-BB20-0D7F6A2CE4BC</string>
+				<string>7D7110E8-A893-44B9-AB87-D178F34998F9</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -149,16 +149,7 @@
 				<key>escaping</key>
 				<integer>102</integer>
 				<key>script</key>
-				<string>query=$1
-
-export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
-source ./wezterm.sh
-
-session_name=$(basename "$query" | sed 's/\.[^.]*$//' | tr -d '.')
-dirname=${query%$}
-
-wezterm-create-workspace $session_name $dirname nvim
-#tmuxinator start nvim $session_name $dirname</string>
+				<string>zsh ./open_nvim.sh "$1"</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -247,37 +238,6 @@ wezterm-create-workspace $session_name $dirname nvim
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>102</integer>
-				<key>script</key>
-				<string>query=$1
-
-export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
-source ./wezterm.sh
-
-session_name=$(basename "$query" | sed 's/\.[^.]*$//' | tr -d '.')
-dirname=${query%/*}
-
-wezterm-create-workspace $session_name $dirname nvim</string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string></string>
-				<key>type</key>
-				<integer>11</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.action.script</string>
-			<key>uid</key>
-			<string>59C6AD61-37CE-45F5-A188-AAA503C5DF7B</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>anchorfields</key>
 				<true/>
 				<key>argumenttrimmode</key>
@@ -342,37 +302,6 @@ wezterm-create-workspace $session_name $dirname nvim</string>
 			<string>alfred.workflow.input.filefilter</string>
 			<key>uid</key>
 			<string>D74B30BF-68EF-4DAA-9115-DC9C2E2729C3</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>102</integer>
-				<key>script</key>
-				<string>query=$1
-
-export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
-source ./wezterm.sh
-
-session_name=$(basename "$query" | sed 's/\.[^.]*$//' | tr -d '.')
-dirname=${query%/*}
-
-wezterm-create-workspace $session_name $dirname nvim</string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string></string>
-				<key>type</key>
-				<integer>11</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.action.script</string>
-			<key>uid</key>
-			<string>554DDF78-C8D2-4265-BB20-0D7F6A2CE4BC</string>
 			<key>version</key>
 			<integer>2</integer>
 		</dict>
@@ -468,20 +397,6 @@ The workspace functions live in wezterm.sh inside the workflow. Requires wezterm
 			<key>ypos</key>
 			<real>50.0</real>
 		</dict>
-		<key>554DDF78-C8D2-4265-BB20-0D7F6A2CE4BC</key>
-		<dict>
-			<key>xpos</key>
-			<real>340.0</real>
-			<key>ypos</key>
-			<real>470.0</real>
-		</dict>
-		<key>59C6AD61-37CE-45F5-A188-AAA503C5DF7B</key>
-		<dict>
-			<key>xpos</key>
-			<real>340.0</real>
-			<key>ypos</key>
-			<real>320.0</real>
-		</dict>
 		<key>70676B9B-4764-4BB9-B484-E16293A94495</key>
 		<dict>
 			<key>xpos</key>
@@ -492,9 +407,9 @@ The workspace functions live in wezterm.sh inside the workflow. Requires wezterm
 		<key>7D7110E8-A893-44B9-AB87-D178F34998F9</key>
 		<dict>
 			<key>xpos</key>
-			<real>340.0</real>
+			<integer>340</integer>
 			<key>ypos</key>
-			<real>170.0</real>
+			<integer>200</integer>
 		</dict>
 		<key>8B8FE353-0857-4F4A-9A81-81947E730B0F</key>
 		<dict>
