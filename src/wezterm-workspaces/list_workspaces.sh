@@ -1,12 +1,12 @@
 #!/usr/bin/env zsh
 # List WezTerm workspaces and output Alfred Script Filter JSON.
-# Sources wezterm.sh from ~/.zsh_sources/
+# Sources the wezterm.sh bundled next to this script.
 
 set -e
-WEZTERM_SCRIPT="$HOME/.zsh_sources/wezterm.sh"
+WEZTERM_SCRIPT="${0:A:h}/wezterm.sh"
 
 if [[ ! -f "$WEZTERM_SCRIPT" ]]; then
-  echo '{"items":[{"title":"Error","subtitle":"wezterm.sh not found at ~/.zsh_sources/wezterm.sh","valid":false}]}'
+  echo '{"items":[{"title":"Error","subtitle":"wezterm.sh not found next to this script","valid":false}]}'
   exit 0
 fi
 

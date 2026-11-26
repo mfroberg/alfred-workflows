@@ -151,7 +151,8 @@
 				<key>script</key>
 				<string>query=$1
 
-source ~/.zshrc
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+source ./wezterm.sh
 
 session_name=$(basename "$query" | sed 's/\.[^.]*$//' | tr -d '.')
 dirname=${query%$}
@@ -253,7 +254,8 @@ wezterm-create-workspace $session_name $dirname nvim
 				<key>script</key>
 				<string>query=$1
 
-source ~/.zshrc
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+source ./wezterm.sh
 
 session_name=$(basename "$query" | sed 's/\.[^.]*$//' | tr -d '.')
 dirname=${query%/*}
@@ -353,7 +355,8 @@ wezterm-create-workspace $session_name $dirname nvim</string>
 				<key>script</key>
 				<string>query=$1
 
-source ~/.zshrc
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+source ./wezterm.sh
 
 session_name=$(basename "$query" | sed 's/\.[^.]*$//' | tr -d '.')
 dirname=${query%/*}
@@ -382,7 +385,8 @@ wezterm-create-workspace $session_name $dirname nvim</string>
 				<integer>102</integer>
 				<key>script</key>
 				<string>workspace=$1
-source ~/.zsh_sources/wezterm.sh
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+source ./wezterm.sh
 wezterm-delete-workspace $workspace</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
@@ -454,7 +458,7 @@ wezterm-delete-workspace $workspace</string>
 nv: .NET solution
 nw: feature worktree
 dw: delete a WezTerm workspace
-Requires wezterm-create-workspace (~/.zshrc) and ~/.zsh_sources/wezterm.sh.</string>
+The workspace functions live in wezterm.sh inside the workflow. Requires wezterm and jq (Homebrew).</string>
 	<key>uidata</key>
 	<dict>
 		<key>264DCC69-D93E-436E-85DA-28355A3C5E75</key>
